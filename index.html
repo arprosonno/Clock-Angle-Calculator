@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Clock Angle Calculator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🕰️ Clock Angle Calculator</h1>
+
+    <div class="card">
+      <h2>🔹 Time ➜ Angle</h2>
+      <label for="timeInput">Select Time:</label>
+      <input type="time" id="timeInput" />
+      <button onclick="calculateAngle()">Calculate Angle</button>
+      <p id="angleResult"></p>
+    </div>
+
+    <div class="card">
+      <h2>🔹 Angle ➜ Possible Times</h2>
+      <label for="angleInput">Enter Angle (0° - 180°):</label>
+      <input type="number" id="angleInput" min="0" max="180" />
+      <button onclick="findTimes()">Find Times</button>
+      <div id="timeResults"></div>
+    </div>
+
+    <footer>
+      <p>Made with ❤️ by <a href="http://epicbytestudio.netlify.app">Epic Byte Studio </a></p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
